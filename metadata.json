@@ -1,0 +1,6 @@
+{
+  "name": "Daily Task & Calendar Organizer",
+  "description": "Every morning, receive a customized daily reminder and AI-powered briefing of the tasks you need to complete for the day, beautifully synchronized with your Google Calendar to maximize scheduling efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
